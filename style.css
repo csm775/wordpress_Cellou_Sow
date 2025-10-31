@@ -1,0 +1,185 @@
+/*
+Theme Name: Astra Child
+Template: astra
+Version: 1.0.0
+Text Domain: astra-child
+Description: Thème enfant basé sur Astra (footer personnalisé).
+*/
+
+/* Ton CSS perso ici au besoin */
+
+/* === HEADER === */
+.sticky-header {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  z-index: 999;
+}
+
+.header-grid {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 1rem 0;
+  gap: 2rem;
+}
+
+.header-title .site-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0073aa;
+  text-decoration: none;
+}
+
+.header-title .site-name:hover {
+  color: #005f8d;
+}
+
+.header-menu {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header-menu a:hover {
+  color: #0073aa;
+}
+
+/* Bouton "Contactez-moi" */
+.header-cta .btn-header {
+  background-color: #0073aa;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.header-cta .btn-header:hover {
+  background-color: #005f8d;
+  transform: translateY(-2px);
+}
+
+/* === FOOTER === */
+.footer-professional {
+  background-color: #ffffff;
+  color: #333;
+  padding: 3rem 0;
+  border-top: 1px solid #e5e5e5;
+  font-size: 0.95rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer-col h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0073aa;
+  margin-bottom: 1rem;
+}
+
+.footer-col p {
+  color: #555;
+  line-height: 1.6;
+  margin: 0.5rem 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-col a {
+  color: #333;
+  text-decoration: none;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.footer-col a:hover {
+  color: #0073aa;
+  transform: translateX(3px);
+}
+
+.copy {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #666;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 1rem;
+}
+
+/* === LAYOUT GLOBAL === */
+body {
+  font-family: "Inter", "Roboto", sans-serif;
+  color: #222;
+  line-height: 1.6;
+  margin: 0;
+  background-color: #fff;
+}
+
+a {
+  color: #0073aa;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #005f8d;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  .header-grid {
+    grid-template-columns: 1fr auto;
+  }
+
+  .header-menu {
+    display: none; 
+  }
+
+  .header-cta .btn-header {
+    padding: 0.5rem 1rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .header-title .site-name {
+    font-size: 1.5rem;
+  }
+
+  .header-cta .btn-header {
+    font-size: 0.9rem;
+  }
+
+  .footer-professional {
+    padding: 2rem 1rem;
+  }
+}
